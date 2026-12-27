@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>05-10-2026</title>
+</head>
+<style>
+    .div1 {
+        width: 500px;
+        height: 300px;
+        top: 200px;
+        right: 200px;
+    }
+    .div2 {
+        width: 300px;
+        height: 200px;
+        top: 250px;
+        right: 100px;     
+    }
+
+    .div3 {
+        width: 100px;
+        height: 400px;
+        top: 150px;
+        right: 400px;
+
+    }
+
+    .div1:hover,.div2:hover,.div3:hover {
+        z-index: 100;
+    }
+
+    .img2 {
+        opacity: 1.0 ;
+    }
+
+    /* p::before{
+        content: "✓";
+    } */
+
+     /* p::after {
+        content: "✓";
+     } */
+
+    /* p::first-letter{
+        color: green;
+        font-size: 20px;
+    } */
+
+     /* div::first-line {
+        color: red;
+        font-size: 20px;
+     } */
+
+    /* div::selection {
+        background: yellow;
+        color: red;
+    } */
+     /* img[alt]{
+        border: 4px solid blue;
+     } */
+      img[alt~="img1"]{
+        border: 4px solid blue;
+     }
+</style>
+
+<body>
+    <!--Today Topics Are-->
+    <!--
+        1.pseudo-elements
+        2.attrributes
+    -->
+    <!--
+            1. pseudo-elements:-
+                - Pseudo-elements are used to style specified parts of an element.
+                - They are similar to pseudo-classes, but they target specific parts of an element rather than the element itself.
+                - Pseudo-elements are prefixed with a double colon (::) to distinguish them from pseudo-classes, which use a single colon (:).
+                there are several pseudo-elements available in CSS, including:
+                    1. ::before
+                    2. ::after
+                    3. ::first-letter
+                    4. ::first-line
+                    5. ::selection
+                Example:-
+                    p::first-letter {
+                        font-size: 200%;
+                    }
+                    p::first-line {
+                        color: blue;
+                    }
+                    p::before {
+                        content: "Note: ";
+                        font-weight: bold;
+                    }
+                    p::after {
+                        content: " (End of paragraph)";
+                        font-style: italic;
+                    }
+                    p::selection {
+                        background: yellow;
+                        color: black;
+                    }
+                
+            2. attributes:-
+                - Attributes are used to provide additional information about an element.
+                - They are specified in the opening tag of an element and consist of a name and a value.
+                - Attributes can be used to control the behavior, appearance, and functionality of an element.
+                Example:-
+                    <a href="https://www.example.com" target="_blank">Visit Example</a>
+                    <img src="image.jpg" alt="Description of the image">
+                    <input type="text" placeholder="Enter your name">
+                attributes can also be used in CSS selectors to apply styles based on the presence or value of an attribute.
+                attributes can also be used in JavaScript to access and manipulate elements based on their attributes.
+                attributes can be classified into several types of selectors are there
+                    1.[attr]
+                    2.[attr=value]
+                    3.[attr~=value]
+                    4.[attr|=value]
+                    5.[attr^=value]
+                    6.[attr$=value]
+                    7.[attr*=value]
+                1.[attr]:- This selector targets elements that have a specific attribute, regardless of its value.
+                    Example:-
+                        [title] {
+                            color: blue;
+                        }
+                2.[attr=value]:- This selector targets elements that have a specific attribute with a specific value.
+                    Example:-
+                        [type="text"] {
+                            border: 1px solid black;
+                        }   
+                3.[attr~=value]:- This selector targets elements that have a specific attribute with a value that contains a specific word (space-separated).
+                    Example:-
+                        [class~="highlight"] {
+                            background-color: yellow;
+                        }
+                4.[attr|=value]:- This selector targets elements that have a specific attribute with a value that starts with a specific word (hyphen-separated).
+                    Example:-
+                        [lang|="en"] {
+                            font-style: italic;
+                        }
+                5.[attr^=value]:- This selector targets elements that have a specific attribute with a value that starts with a specific string.
+                    Example:-
+                        [href^="https"] {
+                            color: green;
+                        }
+                6.[attr$=value]:- This selector targets elements that have a specific attribute with a value that ends with a specific string.
+                    Example:-
+                        [src$=".jpg"] {
+                            border: 1px solid black;
+                        }
+                7.[attr*=value]:- This selector targets elements that have a specific attribute with a value that contains a specific substring.
+                    Example:-
+                        [title*="example"] {
+                            font-weight: bold;
+                        }
+        -->
+</body>
+<!-- <div width="500px" height="900px">
+    CSS attribute selectors allow you to target and style HTML elements based on the presence, value, or partial value
+    of their HTML attributes.They are highly efficient for applying custom styling without adding extra class names or IDs
+    to your markup.
+</div>
+<p>HELLO</p>
+<p>HELLO</p>
+<p>HELLO</p>
+<p>HELLO</p>
+<p>HELLO</p>
+<p>HELLO</p>
+<p>HELLO</p>
+<p>HELLO</p>
+<p>HELLO</p>
+<p>HELLO</p> -->
+<div class="div1">
+    <img src="nature1.jpg" alt="img" width="100%" height="100%">
+</div>
+<div class="div2">
+    <img src="nature2.jpg" alt="img1" width="100%" height="100%" class="img2">
+</div>
+<div class="div3">
+    <img src="nature3.jpg" alt="img2" width="100%" height="100%">
+</div>
+
+</html>
